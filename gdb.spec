@@ -569,5 +569,6 @@ export GDB=$RPM_BUILD_DIR/gdb-for-index
 %doc %{gdb_build}/gdb/doc/{gdb,annotate}.{html,pdf}
 %endif
 %{_infodir}/annotate.info*
+%{_infodir}/ctf-spec.info*
 %{_infodir}/gdb.info*
 %{_infodir}/sframe-spec.info*
